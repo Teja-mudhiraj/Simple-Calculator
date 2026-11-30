@@ -1,0 +1,298 @@
+
+/* GENERAL RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+
+    background:
+        radial-gradient(circle at top left, #25345b, transparent 40%),
+        linear-gradient(135deg, #0b1020, #111827);
+
+    color: white;
+}
+
+
+/* CALCULATOR CONTAINER */
+
+.calculator {
+    width: 380px;
+    max-width: 92%;
+    padding: 28px;
+
+    background: rgba(20, 28, 45, 0.95);
+
+    border: 1px solid #34415b;
+    border-radius: 22px;
+
+    box-shadow:
+        0 25px 60px rgba(0, 0, 0, 0.5),
+        0 0 30px rgba(78, 115, 255, 0.08);
+
+    animation: appear 0.5s ease;
+}
+
+
+/* HEADER */
+
+.calculator-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.calculator-header h1 {
+    font-size: 25px;
+    letter-spacing: 1px;
+}
+
+.calculator-header h1 span {
+    color: #65a8ff;
+}
+
+.calculator-header p {
+    color: #8995aa;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.status-dot {
+    width: 10px;
+    height: 10px;
+    background: #4ade80;
+    border-radius: 50%;
+    box-shadow: 0 0 12px #4ade80;
+}
+
+
+/* DISPLAY */
+
+.display {
+    min-height: 155px;
+    background: #0c1323;
+    border: 1px solid #283651;
+    border-radius: 14px;
+
+    padding: 20px;
+    margin-bottom: 22px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    overflow: hidden;
+}
+
+.display-label {
+    color: #8290a8;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.expression {
+    color: #aab6ca;
+    font-size: 21px;
+    text-align: right;
+    min-height: 30px;
+    overflow-wrap: anywhere;
+}
+
+.result-area {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.result-label {
+    color: #65a8ff;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+#result {
+    color: white;
+    font-size: 35px;
+    font-weight: 600;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+#result.error {
+    color: #ff7777;
+    font-size: 22px;
+}
+
+
+/* BUTTON GRID */
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+
+/* GENERAL BUTTON */
+
+.btn {
+    height: 65px;
+
+    border: 1px solid #35435c;
+    border-radius: 12px;
+
+    background: #202c42;
+    color: white;
+
+    font-size: 21px;
+    font-weight: 500;
+
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+
+/* BUTTON HOVER */
+
+.btn:hover {
+    background: #344665;
+    transform: translateY(-3px);
+    border-color: #65a8ff;
+}
+
+.btn:active {
+    transform: scale(0.94);
+}
+
+
+/* FUNCTION BUTTONS */
+
+.function {
+    background: #293951;
+    color: #65b2ff;
+    font-weight: bold;
+}
+
+.function:hover {
+    background: #354d6d;
+}
+
+
+/* OPERATOR BUTTONS */
+
+.operator {
+    background: #253b60;
+    color: #7bb8ff;
+    font-size: 24px;
+}
+
+.operator:hover {
+    background: #31558a;
+}
+
+
+/* EQUAL BUTTON */
+
+.equal {
+    background: linear-gradient(135deg, #4285f4, #7058e8);
+    border: none;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.equal:hover {
+    background: linear-gradient(135deg, #5a9aff, #876dff);
+    box-shadow: 0 5px 20px #4285f455;
+}
+
+
+/* KEYBOARD FOCUS */
+
+.btn:focus-visible {
+    outline: 2px solid #8bbdff;
+    outline-offset: 3px;
+}
+
+
+/* FOOTER */
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+
+    color: #68758b;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+
+/* ANIMATION */
+
+@keyframes appear {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 480px) {
+
+    .calculator {
+        padding: 20px;
+    }
+
+    .btn {
+        height: 58px;
+        font-size: 19px;
+    }
+
+    #result {
+        font-size: 29px;
+    }
+
+    .buttons {
+        gap: 9px;
+    }
+
+}
+
+
+/* SMALL SCREEN */
+
+@media (max-width: 350px) {
+
+    .calculator {
+        padding: 14px;
+    }
+
+    .btn {
+        height: 52px;
+        font-size: 17px;
+    }
+
+    .display {
+        padding: 14px;
+    }
+
+}

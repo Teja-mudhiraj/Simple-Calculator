@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NovaCalc | Smart Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Main Container -->
+    <main class="calculator">
+
+        <!-- Header -->
+        <div class="calculator-header">
+            <div>
+                <h1>NovaCalc<span>.</span></h1>
+                <p>Smart Calculator</p>
+            </div>
+
+            <div class="status-dot"></div>
+        </div>
+
+
+        <!-- Calculator Display -->
+        <section class="display">
+
+            <div class="display-label">EXPRESSION</div>
+
+            <div id="expression" class="expression"></div>
+
+            <div class="result-area">
+                <span class="result-label">RESULT</span>
+                <div id="result">0</div>
+            </div>
+
+        </section>
+
+
+        <!-- Calculator Buttons -->
+        <section class="buttons">
+
+            <!-- First Row -->
+            <button class="btn function" data-action="clear">AC</button>
+            <button class="btn function" data-action="delete">DEL</button>
+            <button class="btn function" data-value="%">%</button>
+            <button class="btn operator" data-value="/">÷</button>
+
+
+            <!-- Second Row -->
+            <button class="btn" data-value="7">7</button>
+            <button class="btn" data-value="8">8</button>
+            <button class="btn" data-value="9">9</button>
+            <button class="btn operator" data-value="*">×</button>
+
+
+            <!-- Third Row -->
+            <button class="btn" data-value="4">4</button>
+            <button class="btn" data-value="5">5</button>
+            <button class="btn" data-value="6">6</button>
+            <button class="btn operator" data-value="-">−</button>
+
+
+            <!-- Fourth Row -->
+            <button class="btn" data-value="1">1</button>
+            <button class="btn" data-value="2">2</button>
+            <button class="btn" data-value="3">3</button>
+            <button class="btn operator" data-value="+">+</button>
+
+
+            <!-- Fifth Row -->
+            <button class="btn function" data-action="sign">±</button>
+            <button class="btn" data-value="0">0</button>
+            <button class="btn" data-value=".">.</button>
+            <button class="btn equal" data-action="calculate">=</button>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+            <span>POWERED BY JAVASCRIPT</span>
+            <span>VERSION 1.0</span>
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
